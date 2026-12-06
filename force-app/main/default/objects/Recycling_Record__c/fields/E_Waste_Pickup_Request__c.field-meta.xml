@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>E_Waste_Pickup_Request__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <label>E-Waste Pickup Request</label>
+    <referenceTo>E_Waste_Pickup_Request__c</referenceTo>
+    <relationshipLabel>Recycling Records</relationshipLabel>
+    <relationshipName>Recycling_Records</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

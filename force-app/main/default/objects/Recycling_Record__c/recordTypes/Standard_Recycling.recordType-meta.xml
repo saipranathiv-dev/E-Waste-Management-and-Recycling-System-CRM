@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Standard_Recycling</fullName>
+    <active>true</active>
+    <description>Standard e-waste recycling activities</description>
+    <label>Standard Recycling</label>
+    <picklistValues>
+        <picklist>Recycling_Method__c</picklist>
+        <values>
+            <fullName>Material Recovery</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Refurbishment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reuse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Safe Disposal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Recycling_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

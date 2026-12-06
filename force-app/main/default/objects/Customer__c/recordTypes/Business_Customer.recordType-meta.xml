@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Customer</fullName>
+    <active>true</active>
+    <description>Records for business and organization e-waste customers.</description>
+    <label>Business Customer</label>
+    <picklistValues>
+        <picklist>Customer_Type__c</picklist>
+        <values>
+            <fullName>Business</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Organization</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>
